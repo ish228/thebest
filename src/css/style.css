@@ -16,6 +16,7 @@ body {
     background: #0f0f0f;
     color: white;
     touch-action: pan-y;
+    overflow-y: hidden;
 }
 
 .slider {
